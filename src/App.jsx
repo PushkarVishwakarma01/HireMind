@@ -5,8 +5,8 @@ import FindJobs from "./pages/FindJobs";
 import AppliedJobs from "./pages/AppliedJobs";
 import Opportunities from "./pages/Opportunities";
 import Messages from "./pages/Messages";
-import Resources from "./pages/Resources";
 import Settings from "./pages/Settings";
+import Resources from "./pages/Resources";
 
 export default function App() {
     return (
