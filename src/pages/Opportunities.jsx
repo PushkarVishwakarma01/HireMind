@@ -17,12 +17,6 @@ export default function Opportunities() {
       className="flex h-screen bg-[#F8F9FD]"
       style={{ fontFamily: "'Inter', sans-serif" }}
     >
-      {/* Sidebar */}
-
-      <Sidebar
-        collapsed={collapsed}
-        setCollapsed={setCollapsed}
-      />
 
       {/* Main Content */}
 

@@ -25,12 +25,6 @@ export default function Resources() {
       className="flex h-screen bg-[#F8F9FD]"
       style={{ fontFamily: "'Inter', sans-serif" }}
     >
-      {/* Sidebar */}
-
-      <Sidebar
-        collapsed={collapsed}
-        setCollapsed={setCollapsed}
-      />
 
       {/* Main */}
 

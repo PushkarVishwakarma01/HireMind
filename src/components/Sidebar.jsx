@@ -1,4 +1,4 @@
-import { Sparkles,ChevronLeft,ChevronRight,LayoutGrid,Search,Send,Compass,MessageSquare,BookOpen,Settings,LogOut } from "lucide-react";
+import { Sparkles,ChevronLeft,ChevronRight,LayoutGrid,Search,Send,Compass,MessageSquare,BookOpen,Settings,LogOut,ScanSearch } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
 function Sidebar({ collapsed, setCollapsed, active, setActive }) {
@@ -26,6 +26,12 @@ function Sidebar({ collapsed, setCollapsed, active, setActive }) {
         label: "Opportunities",
         icon: Compass,
         path: "/opportunities",
+    },
+
+    {
+        label: "ATS Analyzer",
+        icon: ScanSearch,
+        path: "/ats",
     },
 
     {

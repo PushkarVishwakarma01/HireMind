@@ -96,10 +96,6 @@ export default function AppliedJobs() {
 
   return (
     <div className="flex h-screen bg-[#FBFAFC]">
-      <Sidebar
-        collapsed={collapsed}
-        setCollapsed={setCollapsed}
-      />
 
       <div className="flex flex-1 flex-col overflow-hidden">
 

@@ -76,14 +76,6 @@ export default function FindJobs() {
       className="flex h-screen bg-[#FBFAFC]"
       style={{ fontFamily: "'Inter', sans-serif" }}
     >
-      {/* Sidebar */}
-
-      <Sidebar
-        collapsed={collapsed}
-        setCollapsed={setCollapsed}
-        // active={active}
-        // setActive={setActive}
-      />
 
       {/* Main */}
 

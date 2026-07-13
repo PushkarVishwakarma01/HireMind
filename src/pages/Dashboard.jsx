@@ -17,11 +17,6 @@ export default function Dashboard() {
 
         <div className="flex h-screen">
 
-            <Sidebar
-                collapsed={collapsed}
-                setCollapsed={setCollapsed}
-            />
-
             <div className="flex-1 overflow-y-auto">
 
                 <TopBar />
