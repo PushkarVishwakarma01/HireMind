@@ -10,6 +10,7 @@
 // resolved server-side from the resume, so it's not sent here.
 
 const BASE_URL = import.meta.env?.VITE_API_BASE_URL || "https://api.iampushkar.in";
+// const BASE_URL = import.meta.env?.VITE_API_BASE_URL || "http://localhost:8080";
 
 async function request(path, options = {}) {
   const token = localStorage.getItem("hiremind_token");
